@@ -1,13 +1,20 @@
+
 {
   "name": "backend",
   "version": "1.0.0",
-  "description": "",
-  "main": "index.js",
+  "description": "AI-Based Resume Analyzer Backend",
+  "main": "server.js",
   "scripts": {
-    "test": "echo \"Error: no test specified\" && exit 1"
+    "start": "node server.js",
+    "test": "echo \"No tests specified\""
   },
-  "keywords": [],
-  "author": "",
+  "keywords": [
+    "AI",
+    "Resume Analyzer",
+    "ATS",
+    "Job Matching"
+  ],
+  "author": "Gonte Gayatri",
   "license": "ISC",
   "type": "commonjs",
   "dependencies": {
